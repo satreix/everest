@@ -44,7 +44,7 @@ bazel_dep(name = "toolchains_protoc", version = "0.4.3")
 
 git_override(
     module_name = "gazelle",
-    commit = "db0834047b08125b96417c28869d7e060f0d219c",  # https://github.com/bazel-contrib/bazel-gazelle/pull/2143
+    commit = "ca71527236f681d0546e4404ad55a088888b3e0c",  # https://github.com/bazel-contrib/bazel-gazelle/pull/2143
     remote = "https://github.com/bazel-contrib/bazel-gazelle.git",
 )
 
